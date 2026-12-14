@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-helm-opencost` receives security fixes.
+Only the latest release of `terraform-helm-opencost` receives security fixes.
 
 ## Reporting a vulnerability
 
